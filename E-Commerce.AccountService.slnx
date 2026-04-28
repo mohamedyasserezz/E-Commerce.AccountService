@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="E-Commerce.Api/E-Commerce.Api.csproj" />
-  <Project Path="E-Commerce.Core/E-Commerce.Core.csproj" />
-  <Project Path="E-Commerce.Infrastructure/E-Commerce.Infrastructure.csproj" />
+  <Project Path="E-Commerce.Api/E-Commerce.AccountService.Api.csproj" />
+  <Project Path="E-Commerce.Core/E-Commerce.AccountService.Core.csproj" />
+  <Project Path="E-Commerce.Infrastructure/E-Commerce.AccountService.Infrastructure.csproj" />
 </Solution>
