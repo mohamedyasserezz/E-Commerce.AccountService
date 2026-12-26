@@ -22,5 +22,12 @@ public interface IAccountService
     /// <returns>A task that represents the asynchronous operation. The task result contains an AuthResponse with authentication
     /// details if the login is successful.</returns>
     Task<AuthResponse?> LoginAsync(LoginRequest request);
+
+    /// <summary>
+    /// Asynchronously retrieves user information based on the provided user ID. This method is typically used to fetch details of a user after successful authentication or for profile management purposes.
+    /// </summary>
+    /// <param name="userId">The unique identifier of the user whose information is to be retrieved.</param>
+    /// <returns>A task that represents the asynchronous operation. The task result contains a UserDto with the user's details if found; otherwise, null.</returns>
+    Task<UserDto?> GetUserByIdAsync(Guid userId);
 }
 

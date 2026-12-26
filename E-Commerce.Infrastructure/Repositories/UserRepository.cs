@@ -17,7 +17,7 @@ internal class UserRepository(DapperDbContext _context) : IUserRepository
 
         var numberOfRowsAffected = await _context.Connection.ExecuteAsync(insertStatement, user);
 
-        if (numberOfRowsAffected > 0 ) 
+        if (numberOfRowsAffected > 0)
             return user;
         else
             return null;
@@ -36,5 +36,18 @@ internal class UserRepository(DapperDbContext _context) : IUserRepository
         else
             return null;
     }
-}
 
+    public async Task<ApplicationUser?> GetUserById(Guid userId)
+    {
+        var selectStatement = "SELECT * FROM public.\"Users\" WHERE \"Id\" = @UserId";
+
+        var parameters = new { UserId = userId };
+
+
+        using var connection = _context.Connection;
+
+        return await connection.QueryFirstOrDefaultAsync<ApplicationUser>(selectStatement, parameters);
+
+       
+    }
+}

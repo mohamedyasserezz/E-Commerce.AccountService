@@ -6,8 +6,9 @@ namespace E_Commerce.Core.Dtos
 {
     public enum GenderOptions
     {
-        Male,
-        Female,
-        Other
+        Unknown = 0,
+        Male = 1,
+        Female = 2,
+        Other = 3
     }
 }

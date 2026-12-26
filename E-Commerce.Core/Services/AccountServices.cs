@@ -61,5 +61,14 @@ namespace E_Commerce.Core.Services
             return null;
         }
 
+        public async Task<UserDto?> GetUserByIdAsync(Guid userId)
+        {
+            var user = await _userRepository.GetUserById(userId);
+
+            if (user == null)
+                return null;
+
+            return new UserDto(user.Id, user.Email, user.Name, user.Gender);
+        }
     }
 }
