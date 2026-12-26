@@ -8,6 +8,8 @@ namespace E_Commerce.Api.Controlles;
 [ApiController]
 public class AccountController(IAccountService _accountService) : ControllerBase
 {
+    
+
     [HttpPost("register")]
     public async Task<IActionResult> Register(RegisterRequest request)
     {
